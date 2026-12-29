@@ -1,0 +1,18 @@
+{
+ "packages": 513,
+ "upgrades_min": 929,
+ "upgrades_latest": 873,
+ "saved": {
+  "est": 0.0603,
+  "ci": [
+   0.0446,
+   0.076
+  ]
+ },
+ "one_only": 328,
+ "five_or_more": 27,
+ "max": 24,
+ "share_from_five_or_more": 0.2121,
+ "fewer": 48,
+ "more": 2
+}

@@ -1,0 +1,8 @@
+{
+ "sampled": 300,
+ "answered": 300,
+ "identical": 300,
+ "advisory_matches_both": 3945,
+ "only_ours": 0,
+ "only_osv": 0
+}
