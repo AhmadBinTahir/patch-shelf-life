@@ -47,7 +47,7 @@ if __name__ == "__main__":
     bs = [1 - B[i].sum() / A[i].sum() for i in (rng.integers(0, len(A), len(A)) for _ in range(1000))]
     res = {"packages": len(A), "upgrades_min": int(A.sum()), "upgrades_latest": int(B.sum()),
            "saved": {"est": round(float(1 - B.sum() / A.sum()), 4), "ci": [round(float(x), 4) for x in np.percentile(bs, [2.5, 97.5])]},
-           "one_only": int((A == 1).sum()), "five_or_more": int((A >= 5).sum()), "max": int(A.max()),
+           "repeat_min": int((A - 1).sum()), "repeat_saved": round(float((A - B).sum() / (A - 1).sum()), 4), "one_only": int((A == 1).sum()), "five_or_more": int((A >= 5).sum()), "max": int(A.max()),
            "share_from_five_or_more": round(float(A[A >= 5].sum() / A.sum()), 4), "fewer": int((B < A).sum()), "more": int((B > A).sum())}
     json.dump(res, open(out, "w", newline="\n"), indent=1)
     print(res)

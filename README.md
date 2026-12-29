@@ -6,8 +6,9 @@ This repository holds the protocol, the analysis code, the tests and the aggrega
 
 - [PROTOCOL.md](PROTOCOL.md): definitions and hypotheses, committed before the npm data was analysed.
 - `collect/`: downloads release dates from PyPI and npm.
-- `analysis/`: `core.py` measures shelf life, `analyze.py` runs the protocol, `crosscheck.py` compares version matching with the OSV query service, and `burden.py` replays 2026.
+- `analysis/`: `core.py` measures shelf life, `analyze.py` runs the protocol, `crosscheck.py` compares version matching with the OSV query service, `burden.py` replays 2026, and `extra.py` and `revision.py` hold the exploratory checks.
 - `results/`: the numbers used in the paper.
+- [paper/after-the-patch.pdf](paper/after-the-patch.pdf): the preprint.
 
 ## Run it
 

@@ -37,4 +37,12 @@ Everything else is descriptive. Every hypothesis is reported whatever the result
 
 ## Changes after this version
 
-None.
+The code and definitions above were not changed before the npm result was computed. Added afterwards, and reported as exploratory unless stated:
+
+- `analysis/extra.py`: history groups by period and among popular packages, median shelf life, weakness-type comparison. It also prints the count for H3 directly.
+- `analysis/burden.py`: replay of 2026. It was written and run on PyPI before the npm result was known, but it is not part of the hypotheses.
+- `analysis/crosscheck.py`: comparison with the OSV query service.
+- `analysis/examples.py`: the packages shown in Figure 1.
+- `analysis/revision.py`: checks added after an independent review of the first draft. They covered 2026 by quarter, alerts with full follow-up, weakness types within a package, older branches, and the accuracy of the "three or more" rule. They did not change any hypothesis result.
+
+Clarification: H4 is computed on alerts from 2021 onwards. The committed code did this, but the text above does not say so. `analyze.py` also contains a PyPI comparison of packages with an artificial-intelligence topic, which was run on PyPI after the commit and is reported as descriptive.
